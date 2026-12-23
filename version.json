@@ -1,1 +1,1 @@
-{"versionCode": 10, "versionName": "0.8.2", "notes": "Gaz verirken baş parmağını kaldırmadan yandaki tuşa kaydırıp vites atabiliyorsun, eskisi gibi. Bitişik tuşlarda yanlış basma da önlendi."}
+{"versionCode": 11, "versionName": "0.8.3", "notes": "Parmağını gazdan A'ya kaydırıp vites yükseltirken gaz artık kesilmiyor. Düzenlemede her tuş için GAZ KALSIN ile açıp kapatabilirsin."}
