@@ -1,0 +1,2 @@
+{"surum": 9, "ad": "0.8.1", "commit": "ca60f104643ede0889697e3746bc639015e713d6", "boyut": 35268305, "sha256": "c6c47e1cdf6ffba1561c6634ecb5bda3bd1903ca26b9a72efe7ea4021602577c", "not": "Program artık açılışta kendini güncelliyor."}
+iNUX0KMg6Ef70w0UN+FhwJ7a73yYwAYS1abi003jdLtHWY453DioNjYszr2Eultt0QBiw0Coob23ds4/AZ+27ysa6XmXXmnmFC4PJ/wlw5V7Gl2zCik6TYx9q8kot0Ztzz9MnbQFRq36M1e1h7PsU1blBWnJXPv8fzEU2Epr6ZGztM9vzAlvIONSEKLYO+q5Hf17UZ2IuEq7S92XF6uMcIASTBr3Db1M8w0azTzBYDUJ7XvoPDY28IpgCcRAjbuQzTdplV5L4j1GY78uGWvD1vE0/b9VQjWcNB3kPEylX6v2ch0pZ/cVCdO9xWjZth+wHbMhS7+DZf5K96G0+36quQ==
