@@ -1,1 +1,1 @@
-{"versionCode": 11, "versionName": "0.8.3", "notes": "Parmağını gazdan A'ya kaydırıp vites yükseltirken gaz artık kesilmiyor. Düzenlemede her tuş için GAZ KALSIN ile açıp kapatabilirsin."}
+{"versionCode": 12, "versionName": "0.8.4", "notes": "Direksiyon yarım turu geçince öbür tarafa atlamıyor. Ekrandan çıkınca gaz hemen bırakılıyor. TC/BB anahtarının ortasına dokununca tek adım gidiyor. Tuşlar daha hızlı."}
